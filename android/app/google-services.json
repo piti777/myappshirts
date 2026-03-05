@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1048143625011",
+    "project_id": "e-commercr-app-totorial-f5e97",
+    "storage_bucket": "e-commercr-app-totorial-f5e97.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048143625011:android:f876d0dfaffb4556809c46",
+        "android_client_info": {
+          "package_name": "com.example.myappshirts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3Lx8YPvyTIgegbxqz0ysVZQe5B60C89A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
